@@ -1,0 +1,19 @@
+
+
+body{
+    /* background-color: magenta; */
+    background-image: url("../img/carpet.jpg");
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    color: aqua;
+    background-color: black;
+    font-family: "Eater", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p{
+    background-color: brown;
+}
